@@ -9,21 +9,23 @@ export default function AboutSection() {
         <div className="about-content">
           {/* Intro card */}
           <div className="about-card about-intro" aria-labelledby="about-intro-heading">
-            <h3 id="about-intro-heading" className="card-heading">Applied AI/ML Engineering with Research Depth</h3>
+            <h3 id="about-intro-heading" className="card-heading">AI &amp; Data Engineering, from GenAI Products to Cloud Platforms</h3>
             <p className="lead-text">
-              I am an Applied AI/ML Engineer at <strong>Rio Tinto</strong>, building{' '}
-              <span className="hl">production LLM applications</span> across Azure and AWS — including
-              retrieval-grounded Q&amp;A, document summarisation, agentic chat workflows, and interactive
-              summary refinement — using <strong>React</strong>, async <strong>Python/Quart</strong>,{' '}
-              <strong>Azure OpenAI</strong>, <strong>Azure AI Search</strong>, and <strong>LangGraph</strong>.
-              My delivery focus is <span className="hl">reliability</span>: evaluation coverage, regression
-              checks, tracing, and operational readiness.
+              I am an <strong>AI &amp; Data Engineer</strong> at <strong>Rio Tinto</strong>, bridging{' '}
+              research-grade machine learning and <span className="hl">enterprise production systems</span>.
+              I have built and productionised <span className="hl">3 internal LLM products</span> across
+              Azure and AWS — retrieval-grounded Q&amp;A, document summarisation, and agentic workflows —
+              using <strong>React</strong>, async <strong>Python/Quart</strong>,{' '}
+              <strong>Azure OpenAI</strong>, <strong>Azure AI Search</strong>,{' '}
+              <strong>LangGraph</strong>, and <strong>AWS Bedrock AgentCore</strong>.
             </p>
             <p>
-              I bring a systems and optimisation background from <strong>C#/.NET</strong> and operations
-              research work, plus an <strong>MPhil at QUT</strong> on uncertainty-aware medical imaging AI.
-              I use this blend to ship practical ML systems that are{' '}
-              <span className="hl">measurable, traceable, and maintainable</span>.
+              My current work spans <span className="hl">AWS &amp; Azure platform automation</span>,
+              cloud networking, AI-agent development, CI/CD, and{' '}
+              <span className="hl">AI cost observability (FinOps)</span> — including multi-account AWS
+              access automation, cross-region VPC endpoints, and package/artifact delivery pipelines.
+              Backed by an <strong>MPhil at QUT</strong> on uncertainty-aware medical imaging AI, I ship
+              practical systems that are <span className="hl">measurable, traceable, and maintainable</span>.
             </p>
           </div>
 

@@ -4,17 +4,22 @@ export default function SummarySection() {
       <h2 id="summary-heading">Professional Summary</h2>
       <div className="summary-card">
         <p>
-          Graduate AI/ML Engineer at <strong>Rio Tinto</strong> with <strong>3 delivered rotations</strong>{' '}
-          across software engineering, optimisation R&amp;D, and applied ML. Currently shipping{' '}
-          <span className="hl">production LLM systems</span> on <strong>Azure</strong> — from{' '}
-          RAG pipelines and agentic workflows to evaluation infrastructure and CI/CD quality gates —{' '}
-          serving 200+ internal users.
+          <strong>AI &amp; Data Engineer</strong> at <strong>Rio Tinto</strong> with{' '}
+          <strong>4 delivered rotations</strong> across software engineering, optimisation R&amp;D,
+          applied ML / AI engineering, and data &amp; AI platform engineering. Built and productionised{' '}
+          <strong>3 internal LLM products</strong> across <strong>Azure</strong> and <strong>AWS</strong> —
+          spanning <span className="hl">retrieval-grounded Q&amp;A</span>,{' '}
+          <span className="hl">document summarisation</span>, and{' '}
+          <span className="hl">agentic workflows</span> — with evaluation, observability, and CI/CD.
         </p>
         <p>
-          Backed by an <strong>MPhil</strong> in uncertainty-aware medical imaging AI, 3 published papers,{' '}
-          and a First Class Honours software engineering degree. I combine{' '}
-          <span className="hl">research rigour with delivery discipline</span> to build ML products{' '}
-          that are measurable, traceable, and maintainable.
+          Current work spans <span className="hl">AWS &amp; Azure platform automation</span>,{' '}
+          cloud networking, AI-agent development, CI/CD, and{' '}
+          <span className="hl">AI cost observability (FinOps)</span>. Backed by an{' '}
+          <strong>MPhil</strong> in uncertainty-aware medical imaging AI, 3 published papers, and a
+          First Class Honours software engineering degree, I combine{' '}
+          <span className="hl">research rigour with delivery discipline</span> to build systems that are
+          measurable, traceable, and maintainable.
         </p>
       </div>
     </section>

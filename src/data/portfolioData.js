@@ -10,10 +10,10 @@ export const CONTACT_LINKS = [
 ];
 
 export const PILLARS = [
-  { icon: '🚀', title: 'Production LLM Delivery', desc: 'Shipping internal GenAI tools with retrieval grounding, prompt control, and repeatable deployment workflows.' },
-  { icon: '🔬', title: 'Evaluation and Trust', desc: 'Implementing Arize tracing and offline evaluations to monitor quality drift and support safe iteration.' },
-  { icon: '🧭', title: 'Systems Thinking', desc: 'Connecting data flow, retrieval quality, CI/CD, and observability into reliable AI services.' },
-  { icon: '🤝', title: 'Cross-domain Collaboration', desc: 'Working across engineering, data, and platform teams to move prototypes into usable products.' },
+  { icon: '🚀', title: 'Production GenAI Delivery', desc: 'Shipping internal LLM products across Azure and AWS with retrieval grounding, agentic workflows, and repeatable deployment.' },
+  { icon: '🔬', title: 'Evaluation & Observability', desc: 'Arize / OpenTelemetry tracing and offline LLM evaluation to monitor quality drift and support safe iteration.' },
+  { icon: '☁️', title: 'Cloud Platform Engineering', desc: 'AWS & Azure automation — multi-account access, VPC endpoints, CI/CD, IaC, and package/artifact delivery.' },
+  { icon: '📊', title: 'AI FinOps & Cost Visibility', desc: 'Unifying AI usage and cost sources into canonical reporting to drive attribution, budgeting, and governance.' },
 ];
 
 export const VALUES = [
@@ -26,51 +26,56 @@ export const VALUES = [
 ];
 
 export const METRICS = [
-  { value: '3', label: 'Rotations Delivered', sub: 'Software · Optimisation · Applied ML' },
-  { value: '3', label: 'Selected Publications', sub: 'AI & Medical Imaging' },
+  { value: '4', label: 'Rotations Delivered', sub: 'Software · Optimisation · Applied ML · Platform' },
+  { value: '3', label: 'Production LLM Products', sub: 'Azure & AWS · RAG · Agents' },
   { value: '2', label: 'Cloud Platforms', sub: 'Azure · AWS' },
-  { value: '7', label: 'Courses Tutored', sub: 'Foundations → Machine Learning' },
+  { value: '3', label: 'Selected Publications', sub: 'AI & Medical Imaging' },
 ];
 
 export const QUICK_FACTS = [
-  { icon: '🏢', label: 'Current Role', value: 'Graduate IS&T Engineer (Applied AI/ML)' },
-  { icon: '☁️', label: 'Cloud Stack', value: 'Azure + AWS' },
-  { icon: '📈', label: 'LLM Focus', value: 'RAG, Evaluation, Monitoring' },
+  { icon: '🏢', label: 'Current Role', value: 'AI & Data Engineer (Graduate Program)' },
+  { icon: '☁️', label: 'Cloud Stack', value: 'AWS + Azure' },
+  { icon: '📈', label: 'Focus', value: 'GenAI · Platform · CI/CD · FinOps' },
   { icon: '🔬', label: 'Research Degree', value: 'MPhil (Biomedical Engineering & Computer Science)' },
   { icon: '🏛️', label: 'University', value: 'Queensland University of Technology' },
   { icon: '🌐', label: 'Languages', value: 'English, Mandarin' },
 ];
 
 export const SIDEBAR_SKILLS = [
-  { group: 'Programming', items: ['C# (.NET)', 'Python', 'Quart / FastAPI', 'Node.js', 'React.js', 'Django', 'JavaScript'] },
-  { group: 'AI & Data', items: ['PyTorch', 'TensorFlow', 'Hugging Face', 'LangGraph', 'RAG / Azure AI Search', 'Arize Phoenix', 'OpenTelemetry', 'Prompt Engineering', 'Data Pipelines'] },
+  { group: 'Programming', items: ['Python', 'C# (.NET)', 'Quart / FastAPI', 'React.js', 'TypeScript', 'Node.js', 'Django', 'SQL'] },
+  { group: 'AI & GenAI', items: ['RAG / Azure AI Search', 'LangGraph', 'AWS Bedrock AgentCore', 'Strands Agents SDK', 'PyTorch', 'TensorFlow', 'Hugging Face', 'Embeddings / Vector Search', 'LLM Evaluation'] },
+  { group: 'ML Ops & Observability', items: ['Arize', 'OpenTelemetry', 'OpenInference', 'LLM-as-a-judge', 'Regression Testing', 'Dynatrace'] },
+  { group: 'Cloud & Platform', items: ['AWS (Bedrock · SageMaker · EKS · IAM)', 'Multi-account AWS · VPC Endpoints', 'Secrets Manager · DynamoDB', 'Azure (OpenAI · AI Search · SQL/Synapse)', 'APIM'] },
+  { group: 'DevOps & IaC', items: ['GitHub Actions', 'Azure DevOps Pipelines', 'JFrog Artifactory', 'OpenTofu / Terraform', 'Docker', 'pytest / CI-CD'] },
   { group: 'Optimization', items: ['Linear Programming', 'Heuristic Algorithms', 'Operations Research', 'System Modelling'] },
-  { group: 'Tools & Cloud', items: ['GitHub Actions', 'Docker', 'Azure (OpenAI · AI Search · Cosmos DB)', 'AWS', 'pytest / CI-CD'] },
 ];
 
 export const EXPLORING = [
-  'Agentic Workflows', 'LLM Evaluation', 'Vision Language Models', 'Vector Databases',
-  'Grounded Generation', 'Optimization Engineering', 'Infra-as-Code', 'MLOps', 'DataOps',
+  'Agentic Systems', 'LLM Evaluation', 'AI FinOps', 'Cloud Cost Observability',
+  'Infrastructure Automation', 'Vector Databases', 'Grounded Generation', 'MLOps', 'DataOps',
 ];
 
 export const SKILLS_GRID = [
   {
     title: 'LLM / GenAI',
-    body: '<span class="hl">RAG</span> (chunking, reranking, hybrid retrieval), prompt engineering, guardrails, embeddings, vector search, summarisation, <span class="hl">grounded generation with citations</span>, agentic orchestration (<strong>LangGraph</strong>), intent classification, conditional routing. ML frameworks: <strong>PyTorch</strong>, <strong>TensorFlow</strong>, <strong>Hugging Face</strong>.',
+    body: '<span class="hl">RAG</span> (chunking, reranking, hybrid retrieval), prompt engineering, guardrails, embeddings, vector search, summarisation, <span class="hl">grounded generation with citations</span>, agentic orchestration (<strong>LangGraph</strong>, <strong>Strands Agents SDK</strong>), <strong>AWS Bedrock AgentCore</strong>, intent classification, conditional routing. ML frameworks: <strong>PyTorch</strong>, <strong>TensorFlow</strong>, <strong>Hugging Face</strong>.',
   },
   {
     title: 'ML Engineering',
-    body: '<strong>Arize Phoenix</strong> / <strong>OpenTelemetry</strong> tracing, <span class="hl">LLM-as-a-judge evaluation pipelines</span>, curated eval sets (normal, edge-case, adversarial), golden sets, regression testing, quality dashboards, prompt/version tracking.',
+    body: '<strong>Arize</strong> / <strong>OpenTelemetry</strong> / <strong>OpenInference</strong> tracing, <span class="hl">LLM-as-a-judge evaluation pipelines</span>, curated eval sets (normal, edge-case, adversarial), golden sets, regression testing, quality dashboards, <strong>Dynatrace</strong> observability.',
   },
   {
     title: 'Backend',
-    body: 'Python, <strong>Quart</strong> (async), FastAPI, Node.js, REST APIs, <strong>pytest</strong>, data pipelines, unit/integration testing, C#/.NET.',
+    body: 'Python, <strong>Quart</strong> (async), FastAPI, Node.js, REST APIs, <strong>pytest</strong>, data pipelines, unit/integration testing, C#/.NET, SQL.',
   },
   {
     title: 'Cloud / Infra',
-    body: '<strong>Azure</strong> (OpenAI, AI Search, Blob Storage, Cosmos DB, Key Vault, Document Intelligence), <strong>AWS</strong>, Docker, GitHub Actions, managed identity, secrets management, observability (logs/metrics/traces).',
+    body: '<strong>AWS</strong> (Bedrock, SageMaker, EKS, IAM, multi-account, <span class="hl">VPC endpoints</span>, Secrets Manager, DynamoDB), <strong>Azure</strong> (OpenAI, AI Search, SQL/Synapse, Key Vault, APIM), managed identity, secrets management, networking.',
   },
-
+  {
+    title: 'Platform / DevOps',
+    body: '<strong>GitHub Actions</strong>, <strong>Azure DevOps Pipelines</strong>, <strong>JFrog Artifactory</strong> (package/artifact CI/CD), <strong>OpenTofu/Terraform</strong>, Docker, AWS/Azure CLI, <span class="hl">multi-account access automation</span>, <span class="hl">AI FinOps / cost observability</span>.',
+  },
   {
     title: 'Bonus & Languages',
     body: 'Linear programming, heuristic algorithms (LNS), operations research, <span class="hl">scheduling optimisation</span>, system modelling. Languages: English, Mandarin.',
@@ -79,30 +84,37 @@ export const SKILLS_GRID = [
 
 export const EXPERIENCE = [
   {
-    title: 'Graduate IS&T Engineer (Applied AI/ML)',
+    title: 'AI & Data Engineer (Graduate Program)',
     date: 'Aug 2024 – Present',
     location: 'Rio Tinto, Brisbane, Australia · On-site',
-    tags: ['Python','React','Quart','Azure OpenAI','Azure AI Search','Arize Phoenix','OpenTelemetry','LangGraph','GitHub Actions','AWS','Cosmos DB','C#/.NET','Linear Programming'],
+    tags: ['Python','AWS','Azure','AWS Bedrock AgentCore','LangGraph','Azure OpenAI','Azure AI Search','Arize','OpenTelemetry','GitHub Actions','Azure DevOps','JFrog Artifactory','OpenTofu/Terraform','VPC Endpoints','Secrets Manager','React','Quart','C#/.NET','Linear Programming'],
     rotations: [
       {
-        heading: 'Rotation 3 — Applied ML / LLM Engineering',
+        heading: 'Rotation 4 — Data & AI Platform Engineering',
         points: [
-          'Built and productionised <span class="hl">internal LLM applications</span> serving <strong>200+ enterprise users</strong>, with a <strong>React</strong> frontend and async <strong>Python/Quart</strong> backend, covering <span class="hl">retrieval-grounded Q&A</span>, <span class="hl">document summarisation</span>, <span class="hl">agentic chat workflows</span>, and <span class="hl">interactive summary refinement</span>.',
+          'Built <span class="hl">AWS multi-account access automation</span> that lets a single request provision access across multiple accounts — removing repeated per-account submissions — with <strong>Secrets Manager</strong> ARN handling, defensive validation, <span class="hl">secure output encoding (XSS-safe)</span>, and automated tests.',
+          'Engineered reusable <span class="hl">Azure DevOps and JFrog Artifactory workflows</span> for package publishing, consumption, caching, CLI configuration, and artifact verification; implemented <span class="hl">cross-region AWS VPC endpoint automation</span> with deployment and smoke-test coverage.',
+          'Developed <span class="hl">lakehouse migration AI-agent capabilities</span> — engagement workflows, architecture-diagram generation, <span class="hl">intent-first routing</span>, response guardrails, isolated tracing, and production root-cause analysis.',
+          'Mapped <strong>3 AWS AI cost sources</strong> and consolidated them into one canonical <strong>Azure SQL</strong> reporting layer for <span class="hl">AI TCO / FinOps</span>; led <strong>Claude Code</strong> enablement through the enterprise AI Gateway (<strong>APIM</strong>), with setup guidance, failure analysis, and team documentation.',
+        ],
+      },
+      {
+        heading: 'Rotation 3 — Applied ML / AI Engineering',
+        points: [
+          'Built and productionised <span class="hl">internal LLM applications</span> serving <strong>200+ enterprise users</strong>, with a <strong>React</strong> frontend and async <strong>Python/Quart</strong> backend, covering <span class="hl">retrieval-grounded Q&A</span>, <span class="hl">document summarisation</span>, and <span class="hl">agentic workflows</span>; contributed agent development, observability, UAT, and deployment support for an <strong>AWS Bedrock AgentCore</strong> product.',
           'Designed and implemented <span class="hl">RAG pipelines</span> using <strong>Azure OpenAI</strong> for query optimisation and answer generation, <strong>Azure AI Search</strong> for text, vector, and hybrid retrieval, and <span class="hl">grounded generation with citations</span>.',
-          'Integrated <strong>Arize Phoenix</strong> / <strong>OpenTelemetry</strong> tracing across the <span class="hl">end-to-end LLM pipeline</span> — query optimisation, retrieval, vector embedding spans, and final answer generation — with detailed telemetry for prompts, model outputs, retrieved documents, latency, token usage, and user/session metadata.',
-          'Built <span class="hl">offline evaluation pipelines</span> using <strong>LLM-as-a-judge</strong> with <strong>6 evaluator dimensions</strong> (retrieval relevance, hallucination/grounding, correctness, toxicity, helpfulness, refusal behaviour), tested against <span class="hl">curated prompt sets</span> of ~100 queries covering normal, edge-case, and adversarial/off-topic inputs.',
-          'Developed <strong>GitHub Actions</strong> <span class="hl">CI/CD pipelines</span> for backend unit tests and AI quality checks on push/PR triggers, plus <span class="hl">scheduled monthly evaluation runs</span>, with <strong>Azure CLI</strong> and <span class="hl">managed identity authentication</span>, artifact export, and CI summaries for rapid regression review.',
-          'Wrote <strong>pytest</strong>-based tests achieving <strong>~85% backend coverage</strong> for utilities, async chat logic, and tracing-integrated components, using mocking for <strong>OpenTelemetry</strong>, <strong>Arize</strong>, and external services to ensure reliability in <span class="hl">local and CI environments</span>.',
+          'Integrated <strong>Arize</strong> / <strong>OpenTelemetry</strong> tracing across the <span class="hl">end-to-end LLM pipeline</span> — query optimisation, retrieval, vector embedding spans, and final answer generation — with detailed telemetry for prompts, model outputs, retrieved documents, latency, token usage, and user/session metadata.',
+          'Built <span class="hl">offline evaluation pipelines</span> using <strong>LLM-as-a-judge</strong> with <strong>6 evaluator dimensions</strong> (retrieval relevance, hallucination/grounding, correctness, toxicity, helpfulness, refusal behaviour), tested against <strong>15 curated scenarios</strong> covering normal, edge-case, and adversarial/off-topic inputs.',
+          'Developed <strong>2 GitHub Actions CI/CD pipelines</strong> for backend unit tests and AI quality checks on push/PR triggers, plus <span class="hl">scheduled monthly evaluation runs</span>, with <strong>Azure/AWS CLI</strong> and <span class="hl">managed identity authentication</span>, artifact export, and CI summaries for rapid regression review.',
           'Built <strong>LangGraph</strong>-based orchestration for <span class="hl">agentic summary refinement workflows</span>, including <span class="hl">intent classification</span>, <span class="hl">conditional routing</span>, undo/restore flows, and section-level re-summarisation from raw source chapters.',
-          'Worked with enterprise <strong>Azure</strong> data services including <strong>Azure Blob Storage</strong>, <strong>Cosmos DB</strong>, <strong>Azure Key Vault</strong>, and <strong>Azure Document Intelligence</strong>.',
-          'Contributed to <span class="hl">production-readiness</span> through observability, evaluation infrastructure, <span class="hl">deployment quality gates</span>, and AI system reliability.',
+          'Ran <span class="hl">UAT scenario testing</span> and demonstrated production AI products to SMEs and senior leadership teams.',
         ],
       },
       {
         heading: 'Rotation 2 — Optimisation R&D',
         points: [
           'Prototyped <strong>linear programming</strong> and <span class="hl">heuristic approaches</span> for scheduling and optimisation problems.',
-          'Benchmarked alternative methods comparing <span class="hl">runtime</span>, <span class="hl">solution quality</span>, and <span class="hl">maintainability</span>, achieving up to <strong>~40% runtime reduction</strong> on target scheduling scenarios.',
+          'Benchmarked alternative methods comparing <span class="hl">runtime</span>, <span class="hl">solution quality</span>, and <span class="hl">maintainability</span> using reproducible experiments with optimisation researchers and software engineers.',
           'Productionised successful prototypes into maintainable code, building practical exposure to <strong>operations research</strong>, <span class="hl">LP-based approaches</span>, and <span class="hl">heuristic improvement workflows</span>.',
         ],
       },

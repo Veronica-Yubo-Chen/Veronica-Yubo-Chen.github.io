@@ -33,7 +33,7 @@ export default function Header() {
         </div>
         <img src="/profile-photo.png" alt="Yubo Chen profile photo" className="profile-img" />
         <h1>Yubo Chen (Veronica)</h1>
-        <p className="subtitle">Applied AI/ML Engineer | Brisbane, Australia</p>
+        <p className="subtitle">AI &amp; Data Engineer · GenAI &amp; Cloud Platform | Brisbane, Australia</p>
         <div className="header-contact-info">
           {CONTACT_LINKS.map((link) => (
             <a

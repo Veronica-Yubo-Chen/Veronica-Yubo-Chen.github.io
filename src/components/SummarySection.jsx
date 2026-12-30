@@ -4,22 +4,19 @@ export default function SummarySection() {
       <h2 id="summary-heading">Professional Summary</h2>
       <div className="summary-card">
         <p>
-          <strong>AI &amp; Data Engineer</strong> at <strong>Rio Tinto</strong> with{' '}
-          <strong>4 delivered rotations</strong> across software engineering, optimisation R&amp;D,
-          applied ML / AI engineering, and data &amp; AI platform engineering. Built and productionised{' '}
-          <strong>3 internal LLM products</strong> across <strong>Azure</strong> and <strong>AWS</strong> —
-          spanning <span className="hl">retrieval-grounded Q&amp;A</span>,{' '}
-          <span className="hl">document summarisation</span>, and{' '}
-          <span className="hl">agentic workflows</span> — with evaluation, observability, and CI/CD.
+          <strong>Senior Analyst, Data &amp; AI Engineering</strong> at <strong>Rio Tinto</strong>{' '}
+          (promoted August 2026 from Graduate Software Engineer). I build enterprise AI systems
+          teams can trust: <span className="hl">retrieval and agents people actually use</span>,
+          with the <span className="hl">evaluation, tracing, guardrails and cost attribution</span>{' '}
+          that make them safe to run.
         </p>
         <p>
-          Current work spans <span className="hl">AWS &amp; Azure platform automation</span>,{' '}
-          cloud networking, AI-agent development, CI/CD, and{' '}
-          <span className="hl">AI cost observability (FinOps)</span>. Backed by an{' '}
-          <strong>MPhil</strong> in uncertainty-aware medical imaging AI, 3 published papers, and a
-          First Class Honours software engineering degree, I combine{' '}
-          <span className="hl">research rigour with delivery discipline</span> to build systems that are
-          measurable, traceable, and maintainable.
+          Recent work includes the organisation-level <strong>Bedrock Guardrails baseline</strong>{' '}
+          (170/173 validation tests passing), <span className="hl">AI cost and TCO mapping across
+          40 AWS accounts</span>, cross-account infrastructure templates, and AgentCore migration
+          agents — backed by an <strong>MPhil</strong> in trustworthy, uncertainty-aware medical
+          imaging AI, 3 research publications, and a First Class Honours software engineering
+          degree from QUT.
         </p>
       </div>
     </section>

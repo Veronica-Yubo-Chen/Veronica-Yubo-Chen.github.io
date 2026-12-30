@@ -1633,3 +1633,15 @@ footer::before {
 }
 .contact-icon { font-size:.9rem; }
 @media (max-width:680px){ .header-contact-item span:last-child { display:none; } }
+
+/* P0/P1 hero + about refinements */
+.hero-metrics{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;list-style:none;padding:0;margin:1rem auto .4rem;max-width:820px}
+.hero-metrics li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:.65rem 1rem;min-width:140px;backdrop-filter:blur(10px)}
+.hero-metric-value{display:block;font-size:1.35rem;font-weight:700;color:var(--lp-accent,#ffd687)}
+.hero-metric-label{display:block;font-size:.72rem;letter-spacing:.4px;color:var(--lp-text-soft)}
+.contact-icon{display:inline-flex;align-items:center}
+.pillar-icon{display:flex;align-items:center;justify-content:center;color:var(--lp-accent,#ffd687)}
+.about-lp-row{display:flex;gap:1.2rem;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:1.2rem}
+.lp-gif-small{width:min(240px,70%);margin:0}
+.about-quote{max-width:420px;font-style:italic;color:var(--lp-text-soft)}
+@media (max-width:680px){.hero-metrics li{min-width:calc(50% - .7rem);flex:1}.header-contact-item span:last-child{display:inline}}

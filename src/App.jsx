@@ -3,7 +3,6 @@ import Cosmos from './components/Cosmos';
 import QuickNav from './components/QuickNav';
 import Header from './components/Header';
 import AboutSection from './components/AboutSection';
-import SummarySection from './components/SummarySection';
 import SkillsSection from './components/SkillsSection';
 import ExperienceSection from './components/ExperienceSection';
 import EducationSection from './components/EducationSection';
@@ -22,7 +21,6 @@ export default function App() {
 
       <main className="container" id="main" tabIndex={-1} role="main">
         <AboutSection />
-        <SummarySection />
         <SkillsSection />
         <ExperienceSection />
         <EducationSection />

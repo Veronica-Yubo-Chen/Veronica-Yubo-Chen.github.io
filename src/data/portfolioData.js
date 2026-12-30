@@ -1,27 +1,19 @@
 export const NAV_SECTIONS = [
-  'about', 'summary', 'skills', 'experience', 'education', 'publications', 'projects', 'awards',
+  'about', 'skills', 'experience', 'projects', 'publications', 'awards',
 ];
 
 export const CONTACT_LINKS = [
-  { href: 'mailto:veronicaworkingnow@gmail.com', icon: '📧', label: 'Email Me' },
-  { href: 'https://www.linkedin.com/in/yubo-chen-71a78a183/', icon: '💼', label: 'LinkedIn', external: true },
-  { href: 'https://github.com/Veronica-Yubo-Chen', icon: '🔗', label: 'GitHub', external: true },
+  { href: 'mailto:veronicaworkingnow@gmail.com', icon: 'mail', label: 'Email Me' },
+  { href: 'https://www.linkedin.com/in/yubo-chen-71a78a183/', icon: 'briefcase', label: 'LinkedIn', external: true },
+  { href: 'https://github.com/Veronica-Yubo-Chen', icon: 'link', label: 'GitHub', external: true },
+  { href: '/Yubo_Chen_Resume.pdf', icon: 'download', label: 'Resume (PDF)', download: true },
 ];
 
 export const PILLARS = [
-  { icon: '🛡️', title: 'Enterprise AI Governance', desc: 'Organisation-level Bedrock Guardrails baseline validated by a Python test suite — 170/173 tests passing with no false blocks on routine business content.' },
-  { icon: '🚀', title: 'Applied GenAI & Agents', desc: 'Internal LLM products across Azure and AWS: retrieval-grounded Q&A with citations, LangGraph summarisation, and AgentCore migration agents.' },
-  { icon: '☁️', title: 'Cloud Platform Engineering', desc: 'AWS & Azure automation — cross-account StackSets templates, multi-account access, VPC endpoints, CI/CD, and package/artifact delivery.' },
-  { icon: '📊', title: 'AI FinOps & Cost Visibility', desc: 'AI cost and TCO mapping across 40 AWS accounts, unifying three cost sources into one reporting view for attribution and budgeting.' },
-];
-
-export const VALUES = [
-  { icon: '✨', text: 'Clarity over complexity' },
-  { icon: '🧪', text: 'Measured experimentation' },
-  { icon: '🛠️', text: 'Practical craftsmanship' },
-  { icon: '🌱', text: 'Sustainable growth' },
-  { icon: '🤍', text: 'User empathy' },
-  { icon: '📏', text: 'Evidence guided' },
+  { icon: 'shield', title: 'Enterprise AI Governance', desc: 'Organisation-level Bedrock Guardrails baseline validated by a Python test suite — 170/173 tests passing with no false blocks on routine business content.' },
+  { icon: 'rocket', title: 'Applied GenAI & Agents', desc: 'Internal LLM products across Azure and AWS: retrieval-grounded Q&A with citations, LangGraph summarisation, and AgentCore migration agents.' },
+  { icon: 'cloud', title: 'Cloud Platform Engineering', desc: 'AWS & Azure automation — cross-account StackSets templates, multi-account access, VPC endpoints, CI/CD, and package/artifact delivery.' },
+  { icon: 'chart', title: 'AI FinOps & Cost Visibility', desc: 'AI cost and TCO mapping across 40 AWS accounts, unifying three cost sources into one reporting view for attribution and budgeting.' },
 ];
 
 export const METRICS = [
@@ -29,29 +21,6 @@ export const METRICS = [
   { value: '40', label: 'AWS Accounts Mapped', sub: 'AI cost, TCO & FinOps attribution' },
   { value: '6', label: 'LLM-as-Judge Evaluators', sub: 'Retrieval · grounding · safety · quality' },
   { value: '3', label: 'Research Publications', sub: 'Trustworthy AI & medical imaging' },
-];
-
-export const QUICK_FACTS = [
-  { icon: '🏢', label: 'Current Role', value: 'Senior Analyst – Data & AI Engineering, Rio Tinto' },
-  { icon: '☁️', label: 'Cloud Stack', value: 'AWS + Azure' },
-  { icon: '📈', label: 'Focus', value: 'AI Platform · Guardrails · FinOps · Agents' },
-  { icon: '🔬', label: 'Research Degree', value: 'MPhil (Biomedical Engineering & Computer Science)' },
-  { icon: '🏛️', label: 'University', value: 'Queensland University of Technology' },
-  { icon: '🌐', label: 'Languages', value: 'English, Mandarin' },
-];
-
-export const SIDEBAR_SKILLS = [
-  { group: 'Programming', items: ['Python (FastAPI / Quart / pytest / Pandas)', 'C# (.NET)', 'TypeScript', 'React.js', 'Node.js', 'Django', 'SQL', 'REST APIs'] },
-  { group: 'AI & GenAI', items: ['AWS Bedrock / AgentCore / Guardrails', 'Strands Agents SDK', 'LangGraph', 'Azure OpenAI', 'Azure AI Search', 'Bedrock Knowledge Bases', 'RAG / Hybrid Retrieval', 'LLM-as-a-Judge'] },
-  { group: 'Evaluation & Observability', items: ['Arize', 'OpenTelemetry', 'OpenInference', 'Regression Testing', 'Dynatrace'] },
-  { group: 'Cloud & Data', items: ['AWS IAM · VPC Endpoints · Secrets Manager', 'CloudFormation StackSets · S3', 'Azure SQL · Entra · APIM', 'Databricks · Blob · Cosmos DB', 'Terraform / OpenTofu'] },
-  { group: 'DevOps & Delivery', items: ['GitHub Actions', 'Azure DevOps Pipelines', 'JFrog Artifactory', 'Docker', 'pytest / CI-CD'] },
-  { group: 'ML & Optimisation', items: ['PyTorch', 'TensorFlow', 'scikit-learn', 'Hugging Face', 'Transfer Learning', 'Knowledge Distillation', 'Semi-Supervised Learning', 'Linear Programming & Heuristics'] },
-];
-
-export const EXPLORING = [
-  'Agentic Systems', 'LLM Evaluation', 'AI FinOps', 'Cloud Cost Observability',
-  'Infrastructure Automation', 'Vector Databases', 'Grounded Generation', 'AI Reliability',
 ];
 
 export const SKILLS_GRID = [
@@ -104,30 +73,19 @@ export const EXPERIENCE = [
       {
         heading: 'Data & AI Platform Engineering',
         points: [
-          'Owned <strong>two epics</strong> within a seven-stage, human-in-the-loop Databricks migration agent programme on <strong>AWS Bedrock AgentCore</strong> — engagement and target-architecture agents, S3/Azure DevOps integration, architecture-diagram generation, intent routing, tracing isolation and production root-cause analysis.',
-          'Built <span class="hl">AWS multi-account access automation</span> and reusable <span class="hl">Azure DevOps / JFrog Artifactory workflows</span> for package publishing across four ecosystems; the JFrog automation was recognised with a <strong>Rio Tinto Rock Star Award</strong>.',
-          'Implemented <span class="hl">cross-region VPC endpoint automation</span> with deployment and smoke-test coverage.',
+          'Owned <strong>two epics</strong> in a seven-stage, human-in-the-loop Databricks migration agent programme on <strong>AWS Bedrock AgentCore</strong>; built multi-account access and <span class="hl">JFrog Artifactory</span> delivery automation recognised with a <strong>Rio Tinto Rock Star Award</strong>.',
         ],
       },
       {
         heading: 'Applied AI Engineering',
         points: [
-          'Built internal LLM products with a <strong>React</strong> frontend and async <strong>Python/Quart</strong> backend: <span class="hl">retrieval-grounded SharePoint Q&A</span> (Azure AI Search hybrid retrieval, cited answers) and a <strong>LangGraph</strong> summarisation product with undo/restore/regenerate.',
-          'Built offline evaluation with <strong>6 LLM-as-a-judge evaluators</strong> and 15 curated test prompts in <strong>GitHub Actions</strong>, plus <strong>Arize</strong> tracing for regression analysis.',
-          'Instrumented an investment-modelling agent with <strong>OpenTelemetry / OpenInference / OTLP-gRPC</strong> for session-level trace replay in Arize.',
+          'Built internal LLM products (React + async Python/Quart): <span class="hl">retrieval-grounded SharePoint Q&A</span> with cited answers and a <strong>LangGraph</strong> summarisation product, evaluated by <strong>6 LLM-as-a-judge evaluators</strong> in CI with <strong>Arize</strong> tracing.',
         ],
       },
       {
-        heading: 'Optimisation R&D',
+        heading: 'Optimisation R&D and Software Engineering',
         points: [
-          'Prototyped <strong>linear programming</strong> and <span class="hl">heuristic (LNS) approaches</span> for scheduling problems, benchmarking runtime, solution quality and maintainability with reproducible experiments.',
-        ],
-      },
-      {
-        heading: 'Software Engineering',
-        points: [
-          'Delivered features for a <span class="hl">long-horizon mine-planning optimisation</span> application in <strong>C#/.NET</strong>, including statistical and linear optimisation components and six AMPL integration fixes.',
-          'Refactored core modules and expanded <span class="hl">automated unit-test coverage</span> on key production paths.',
+          'Delivered <span class="hl">long-horizon mine-planning optimisation</span> features in <strong>C#/.NET</strong> and benchmarked <strong>linear programming</strong> and heuristic (LNS) scheduling approaches.',
         ],
       },
     ],

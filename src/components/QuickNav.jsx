@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { useActiveSection } from '../hooks/useActiveSection';
-import { NAV_SECTIONS } from '../data/portfolioData';
+import { NAV_SECTIONS, NAV_LABELS } from '../data/portfolioData';
 import ThemeToggle from './ThemeToggle';
 
 export default function QuickNav() {
@@ -25,7 +25,7 @@ export default function QuickNav() {
             href={`#${id}`}
             className={`qn-link${activeId === id ? ' active' : ''}`}
           >
-            {id.charAt(0).toUpperCase() + id.slice(1)}
+            {NAV_LABELS[id] || id}
           </a>
         ))}
       </div>

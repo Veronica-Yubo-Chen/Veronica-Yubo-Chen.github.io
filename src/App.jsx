@@ -21,11 +21,11 @@ export default function App() {
 
       <main className="container" id="main" tabIndex={-1} role="main">
         <AboutSection />
-        <SkillsSection />
+        <ProjectsSection />
         <ExperienceSection />
+        <SkillsSection />
         <EducationSection />
         <PublicationsSection />
-        <ProjectsSection />
         <AwardsSection />
       </main>
 

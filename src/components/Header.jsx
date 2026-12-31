@@ -7,7 +7,7 @@ export default function Header() {
       <div className="container">
         <img src="/profile-photo.png" alt="Yubo Chen profile photo" className="profile-img" />
         <h1>Yubo Chen (Veronica)</h1>
-        <p className="subtitle">Senior Analyst, Data &amp; AI Engineering · Enterprise AI Platforms &amp; Applied GenAI | Brisbane, Australia</p>
+        <p className="subtitle"><span className="subtitle-role">Senior Analyst, Data &amp; AI Engineering</span><br />Enterprise AI Platforms &amp; Applied GenAI · Brisbane, Australia</p>
         <ul className="hero-metrics" aria-label="Key results">
           {METRICS.map((m) => (
             <li key={m.label}>

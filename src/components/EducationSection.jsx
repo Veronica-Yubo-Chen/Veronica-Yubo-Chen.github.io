@@ -8,8 +8,10 @@ export default function EducationSection() {
         {EDUCATION.map((edu) => (
           <div className="education-item" key={edu.title}>
             <h3>{edu.title}</h3>
-            <div className="date">{edu.date}</div>
-            <div className="location">{edu.location}</div>
+            <div className="meta-row">
+              <span className="date">{edu.date}</span>
+              <span className="location">{edu.location}</span>
+            </div>
             <div className="edu-tags" aria-label="Key focus areas">
               {edu.tags.map((t) => <span key={t}>{t}</span>)}
             </div>

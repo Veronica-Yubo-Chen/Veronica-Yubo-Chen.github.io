@@ -1,6 +1,16 @@
 export const NAV_SECTIONS = [
-  'about', 'skills', 'experience', 'projects', 'publications', 'awards',
+  'about', 'projects', 'experience', 'skills', 'education', 'publications', 'awards',
 ];
+
+export const NAV_LABELS = {
+  about: 'About',
+  projects: 'Work',
+  experience: 'Experience',
+  skills: 'Skills',
+  education: 'Education',
+  publications: 'Papers',
+  awards: 'Awards',
+};
 
 export const CONTACT_LINKS = [
   { href: 'mailto:veronicaworkingnow@gmail.com', icon: 'mail', label: 'Email Me' },
@@ -26,27 +36,28 @@ export const METRICS = [
 export const SKILLS_GRID = [
   {
     title: 'LLM / GenAI',
-    body: '<strong>AWS Bedrock</strong> (Guardrails, Knowledge Bases, <strong>AgentCore</strong>), <strong>Strands Agents SDK</strong>, <strong>LangGraph</strong> orchestration, <span class="hl">RAG with hybrid retrieval and citations</span> (<strong>Azure AI Search</strong>), intent classification and conditional routing. ML frameworks: <strong>PyTorch</strong>, <strong>TensorFlow</strong>, <strong>Hugging Face</strong>.',
+    items: ['AWS Bedrock', 'Bedrock Guardrails', 'Knowledge Bases', 'AgentCore', 'Strands Agents SDK', 'LangGraph', 'RAG with hybrid retrieval & citations', 'Azure AI Search', 'Intent classification & routing', 'PyTorch', 'TensorFlow', 'Hugging Face'],
   },
   {
     title: 'Evaluation & Observability',
-    body: '<span class="hl">LLM-as-a-judge evaluation pipelines</span> (6 evaluators), curated test sets, regression checks in CI, and <strong>Arize</strong> / <strong>OpenTelemetry</strong> / <strong>OpenInference</strong> tracing for session-level root-cause analysis. <strong>Dynatrace</strong> observability.',
+    items: ['LLM-as-a-judge pipelines (6 evaluators)', 'Curated test sets', 'Regression checks in CI', 'Arize', 'OpenTelemetry', 'OpenInference', 'Dynatrace'],
+    note: 'Session-level tracing for root-cause analysis of agent behaviour.',
   },
   {
     title: 'Backend',
-    body: 'Python (<strong>FastAPI</strong>, <strong>Quart</strong>, <strong>pytest</strong>, Pandas), Node.js, REST APIs, C#/.NET, SQL, data pipelines, unit/integration testing.',
+    items: ['Python', 'FastAPI', 'Quart', 'pytest', 'Pandas', 'Node.js', 'REST APIs', 'C#/.NET', 'SQL', 'Data pipelines', 'Unit & integration testing'],
   },
   {
     title: 'Cloud / Infra',
-    body: '<strong>AWS</strong> (Bedrock, IAM, multi-account, <span class="hl">VPC endpoints</span>, Secrets Manager, <span class="hl">CloudFormation StackSets</span>, S3), <strong>Azure</strong> (OpenAI, AI Search, SQL, Entra, APIM, Databricks), <strong>Terraform/OpenTofu</strong>.',
+    items: ['AWS (Bedrock, IAM, multi-account)', 'VPC endpoints', 'Secrets Manager', 'CloudFormation StackSets', 'S3', 'Azure OpenAI', 'Azure AI Search', 'Azure SQL', 'Entra', 'APIM', 'Databricks', 'Terraform / OpenTofu'],
   },
   {
     title: 'Platform / DevOps',
-    body: '<strong>GitHub Actions</strong>, <strong>Azure DevOps Pipelines</strong>, <strong>JFrog Artifactory</strong> reusable package workflows, Docker, <span class="hl">multi-account access automation</span>, <span class="hl">AI FinOps / cost attribution</span>.',
+    items: ['GitHub Actions', 'Azure DevOps Pipelines', 'JFrog Artifactory', 'Docker', 'Multi-account access automation', 'AI FinOps / cost attribution'],
   },
   {
     title: 'Bonus & Languages',
-    body: 'Linear programming, heuristic optimisation (LNS), operations research, system modelling. Languages: English, Mandarin.',
+    items: ['Linear programming', 'Heuristic optimisation (LNS)', 'Operations research', 'System modelling', 'English', 'Mandarin'],
   },
 ];
 

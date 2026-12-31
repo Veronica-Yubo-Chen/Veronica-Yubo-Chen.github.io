@@ -22,12 +22,15 @@ export default function ExperienceSection() {
   return (
     <section className="section" id="experience" aria-labelledby="experience-heading" role="region">
       <h2 id="experience-heading">Professional Experience</h2>
+      <p className="section-lede">From graduate rotations to enterprise AI platform work — plus teaching at QUT since 2023.</p>
       <div className="experience-timeline">
         {EXPERIENCE.map((exp) => (
           <div className="experience-item" key={exp.title}>
             <h3>{exp.title}</h3>
-            <div className="date">{exp.date}</div>
-            <div className="location">{exp.location}</div>
+            <div className="meta-row">
+              <span className="date">{exp.date}</span>
+              <span className="location">{exp.location}</span>
+            </div>
             <TagList tags={exp.tags} />
 
             {exp.rotations
